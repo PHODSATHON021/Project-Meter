@@ -1,0 +1,314 @@
+/* Love Tree Camp - Modern Minimalist Nature Theme (Bootstrap 5.3) */
+:root {
+  --camp-bg: #f7f6f2;
+  --camp-surface: #ffffff;
+  --camp-surface-subtle: #f1f4ef;
+  --camp-border: #e6e4dd;
+  --camp-text: #1c2822;
+  --camp-muted: #637067;
+  --camp-primary: #214e34;
+  --camp-primary-hover: #183b27;
+  --camp-primary-soft: #ebf2ed;
+  --camp-accent: #c87d32;
+  --camp-accent-soft: #fbf1e4;
+  --camp-info: #1d6fa5;
+  --camp-info-soft: #eaf3fa;
+  --camp-success: #227446;
+  --camp-success-soft: #e9f5ee;
+  --camp-danger: #c93b3b;
+  --camp-danger-soft: #fbecec;
+  --camp-shadow: 0 8px 30px rgba(28, 40, 34, 0.05);
+  --camp-shadow-sm: 0 2px 10px rgba(28, 40, 34, 0.03);
+  --camp-radius: 20px;
+}
+
+body {
+  font-family: 'Noto Sans Thai', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--camp-bg);
+  background-image: radial-gradient(circle at 15% 0%, rgba(33, 78, 52, 0.045) 0%, transparent 45%),
+                    radial-gradient(circle at 85% 10%, rgba(200, 125, 50, 0.04) 0%, transparent 40%);
+  color: var(--camp-text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Frosted Glass Navbar */
+.camp-navbar {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--camp-border);
+}
+
+.camp-brand {
+  font-weight: 800;
+  color: var(--camp-primary);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.camp-brand:hover {
+  color: var(--camp-primary-hover);
+}
+
+.camp-brand-dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: var(--camp-primary-soft);
+  color: var(--camp-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.camp-nav-link {
+  color: var(--camp-muted);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.18s ease;
+}
+
+.camp-nav-link:hover {
+  color: var(--camp-primary);
+  background-color: var(--camp-surface-subtle);
+}
+
+.camp-nav-link.active {
+  background-color: var(--camp-primary);
+  color: #ffffff;
+}
+
+/* Minimalist Organic Cards */
+.camp-card {
+  background: var(--camp-surface);
+  border: 1px solid var(--camp-border);
+  border-radius: var(--camp-radius);
+  box-shadow: var(--camp-shadow);
+}
+
+.camp-hero-band {
+  background: linear-gradient(135deg, #214e34 0%, #2f6948 100%);
+  color: #ffffff;
+  border-radius: var(--camp-radius);
+  box-shadow: 0 12px 32px rgba(33, 78, 52, 0.18);
+}
+
+.camp-stat-box {
+  background: var(--camp-surface-subtle);
+  border-radius: 14px;
+  padding: 0.85rem 0.75rem;
+}
+
+/* Clean Status Pills with Dot */
+.camp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.34rem 0.82rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.camp-badge::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.camp-badge-success { background: var(--camp-success-soft); color: var(--camp-success); }
+.camp-badge-info    { background: var(--camp-info-soft);    color: var(--camp-info); }
+.camp-badge-warn    { background: var(--camp-accent-soft);  color: #a65f19; }
+.camp-badge-danger  { background: var(--camp-danger-soft);  color: var(--camp-danger); }
+.camp-badge-muted   { background: #ecebe6;                  color: #5c665f; }
+
+/* Buttons & Inputs */
+.btn-camp {
+  background-color: var(--camp-primary);
+  border-color: var(--camp-primary);
+  color: #ffffff;
+  font-weight: 700;
+  min-height: 46px;
+  border-radius: 999px;
+  padding-inline: 1.35rem;
+  transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+.btn-camp:hover,
+.btn-camp:focus-visible {
+  background-color: var(--camp-primary-hover);
+  border-color: var(--camp-primary-hover);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-camp:disabled {
+  background-color: #a5b1a9;
+  border-color: #a5b1a9;
+  color: #ffffff;
+  transform: none;
+}
+
+.btn-touch {
+  min-height: 46px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.form-control,
+.form-select {
+  border-color: var(--camp-border);
+  background-color: #fbfbf9;
+  border-radius: 14px;
+  padding: 0.65rem 0.95rem;
+  color: var(--camp-text);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--camp-primary);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(33, 78, 52, 0.12);
+}
+
+.preset-btn {
+  min-height: 46px;
+  border: 1.5px solid var(--camp-border);
+  background: #fbfbf9;
+  color: var(--camp-text);
+  font-weight: 700;
+  border-radius: 999px;
+  transition: all 0.15s ease;
+}
+
+.preset-btn:hover {
+  border-color: var(--camp-primary);
+  color: var(--camp-primary);
+  background: #ffffff;
+}
+
+.preset-btn.active {
+  background: var(--camp-primary);
+  border-color: var(--camp-primary);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(33, 78, 52, 0.22);
+}
+
+/* Energy Gauge */
+.camp-progress {
+  height: 10px;
+  background: #e3e8e2;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.camp-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #214e34 0%, #3d8b5e 100%);
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+/* Optional Guest Info Toggle */
+details.camp-details summary {
+  cursor: pointer;
+  list-style: none;
+  color: var(--camp-primary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+details.camp-details summary::-webkit-details-marker {
+  display: none;
+}
+
+/* QR & Slip Upload */
+.qr-card {
+  background: #fbfbf9;
+  border: 1px solid var(--camp-border);
+  border-radius: 18px;
+  padding: 1.35rem 1.15rem;
+  text-align: center;
+}
+
+.qr-frame {
+  display: inline-block;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #e2e8e0;
+  border-radius: 16px;
+  box-shadow: var(--camp-shadow-sm);
+}
+
+.slip-dropzone {
+  background: var(--camp-surface-subtle);
+  border: 1.5px dashed #9cb3a3;
+  border-radius: 16px;
+  padding: 1.1rem;
+}
+
+.slip-preview {
+  max-height: 220px;
+  width: auto;
+  max-width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--camp-border);
+  display: none;
+  margin: 0.75rem auto 0;
+}
+
+/* Tables */
+.camp-table thead th {
+  font-size: 0.78rem;
+  color: var(--camp-muted);
+  background: transparent;
+  border-bottom: 1.5px solid var(--camp-border);
+  font-weight: 700;
+  white-space: nowrap;
+  padding: 0.75rem 0.65rem;
+}
+
+.camp-table tbody td {
+  vertical-align: middle;
+  border-bottom-color: #f0efe9;
+  padding: 0.85rem 0.65rem;
+}
+
+.camp-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Native Confirm Dialog */
+dialog.camp-dialog {
+  border: 1px solid var(--camp-border);
+  border-radius: 20px;
+  padding: 1.4rem 1.5rem;
+  max-width: 420px;
+  width: calc(100% - 2rem);
+  background: var(--camp-surface);
+  color: var(--camp-text);
+  box-shadow: 0 24px 60px rgba(28, 40, 34, 0.22);
+}
+
+dialog.camp-dialog::backdrop {
+  background: rgba(28, 40, 34, 0.45);
+  backdrop-filter: blur(3px);
+}
